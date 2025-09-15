@@ -1,6 +1,5 @@
 #include <post.h>
 
-// Callback to capture response data
 size_t WriteCallback(void* contents, size_t size, size_t nmemb, void* userp) {
     size_t totalSize = size * nmemb;
     std::string* response = static_cast<std::string*>(userp);
@@ -8,7 +7,6 @@ size_t WriteCallback(void* contents, size_t size, size_t nmemb, void* userp) {
     return totalSize;
 }
 
-// Function to perform POST request
 std::string httpPostRequest(const std::string& url, const std::string& postData) {
     CURL* curl;
     CURLcode res;

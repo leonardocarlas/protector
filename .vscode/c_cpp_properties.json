@@ -4,7 +4,10 @@
             "name": "Linux",
             "includePath": [
                 "${workspaceFolder}/**",
-                "/usr/include/x86_64-linux-gnu",  // Add this if curl.h is here
+                "/usr/include/x86_64-linux-gnu",
+                "/home/leonardocarlas/Documents/protector/opencv",
+                "/home/leonardocarlas/Documents/protector/opencv/modules/gapi/include/opencv2/gapi/opencv_includes.hpp",
+                "/usr/include/libcamera"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/gcc",
